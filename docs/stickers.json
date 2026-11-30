@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-11-30T15:16:20.139Z",
+  "atualizadoEm": "2026-11-30T17:51:09.338Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -73,7 +73,7 @@
           "id": "PancakesAlbum.1.8",
           "nome": "Supercliente",
           "nomeEn": "Super Shopper",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -81,7 +81,7 @@
           "id": "PancakesAlbum.1.9",
           "nome": "Vitória do Sr. Destino",
           "nomeEn": "Mr. Doom's Win",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         }
@@ -137,7 +137,7 @@
           "id": "PancakesAlbum.2.6",
           "nome": "Defensor",
           "nomeEn": "Defender",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -633,7 +633,7 @@
           "id": "PancakesAlbum.8.8",
           "nome": "Adam Warlock",
           "nomeEn": "Adam Warlock",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
