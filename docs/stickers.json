@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-03T12:10:56.727Z",
+  "atualizadoEm": "2026-12-03T19:03:17.208Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -25,7 +25,7 @@
           "id": "PancakesAlbum.1.2",
           "nome": "Sofia, a Tempestuosa",
           "nomeEn": "Sofia Storms In",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -41,7 +41,7 @@
           "id": "PancakesAlbum.1.4",
           "nome": "Filhote do trovão",
           "nomeEn": "Pup of Thunder",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 1,
           "holo": null
         },
@@ -73,7 +73,7 @@
           "id": "PancakesAlbum.1.8",
           "nome": "Supercliente",
           "nomeEn": "Super Shopper",
-          "tenho": 1,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -113,7 +113,7 @@
           "id": "PancakesAlbum.2.3",
           "nome": "Mãos da devastação",
           "nomeEn": "Hands of Havoc",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -129,7 +129,7 @@
           "id": "PancakesAlbum.2.5",
           "nome": "Dominância do Destino",
           "nomeEn": "Dominance of Doom",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -201,7 +201,7 @@
           "id": "PancakesAlbum.3.4",
           "nome": "Escudo do Guardião Verm.",
           "nomeEn": "Red Guardian's Shield",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 1,
           "holo": null
         },
@@ -273,7 +273,7 @@
           "id": "PancakesAlbum.4.3",
           "nome": "Homem-Areia",
           "nomeEn": "Sandman",
-          "tenho": 3,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -345,7 +345,7 @@
           "id": "PancakesAlbum.5.2",
           "nome": "Motocicleta do Steve",
           "nomeEn": "Steve's Motorcycle",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -369,7 +369,7 @@
           "id": "PancakesAlbum.5.5",
           "nome": "Quinjet",
           "nomeEn": "Quinjet",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -417,7 +417,7 @@
           "id": "PancakesAlbum.6.1",
           "nome": "Resumo matinal",
           "nomeEn": "Morning Brief",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -521,7 +521,7 @@
           "id": "PancakesAlbum.7.4",
           "nome": "Lugarnenhum",
           "nomeEn": "Knowhere",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -545,7 +545,7 @@
           "id": "PancakesAlbum.7.7",
           "nome": "Clarim Diário",
           "nomeEn": "Daily Bugle",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -553,7 +553,7 @@
           "id": "PancakesAlbum.7.8",
           "nome": "Mansão Stark",
           "nomeEn": "Stark Mansion",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -585,7 +585,7 @@
           "id": "PancakesAlbum.8.2",
           "nome": "Groot",
           "nomeEn": "Groot",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -601,7 +601,7 @@
           "id": "PancakesAlbum.8.4",
           "nome": "Gamora",
           "nomeEn": "Gamora",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -721,7 +721,7 @@
           "id": "PancakesAlbum.9.9",
           "nome": "Vigilância no terraço",
           "nomeEn": "Rooftop Watch",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         }
@@ -753,7 +753,7 @@
           "id": "PancakesAlbum.10.3",
           "nome": "Lotação da Esquilo",
           "nomeEn": "Squirrel Shuttle",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         },
@@ -777,7 +777,7 @@
           "id": "PancakesAlbum.10.6",
           "nome": "Em busca da pipa",
           "nomeEn": "Kite Quest",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         },
@@ -857,7 +857,7 @@
           "id": "PancakesAlbum.11.6",
           "nome": "Parada das lembrancinhas",
           "nomeEn": "Souvenir Stop",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -1347,7 +1347,7 @@
           "id": "PancakesAlbum.17.1",
           "nome": "X-23",
           "nomeEn": "X-23",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 4,
           "holo": null
         },
@@ -1511,7 +1511,7 @@
           "id": "PancakesAlbum.18.9",
           "nome": "Magneto",
           "nomeEn": "Magneto",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 11,
           "holo": null
         }
