@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-11-30T17:51:09.338Z",
+  "atualizadoEm": "2026-12-03T12:10:56.727Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -25,7 +25,7 @@
           "id": "PancakesAlbum.1.2",
           "nome": "Sofia, a Tempestuosa",
           "nomeEn": "Sofia Storms In",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 1,
           "holo": null
         },
@@ -41,7 +41,7 @@
           "id": "PancakesAlbum.1.4",
           "nome": "Filhote do trovão",
           "nomeEn": "Pup of Thunder",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -49,7 +49,7 @@
           "id": "PancakesAlbum.1.5",
           "nome": "Caça à fantasia",
           "nomeEn": "Costume Hunt",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -57,7 +57,7 @@
           "id": "PancakesAlbum.1.6",
           "nome": "Lanche da Pantera",
           "nomeEn": "Panther Snack",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -105,7 +105,7 @@
           "id": "PancakesAlbum.2.2",
           "nome": "Artes ocultas do Destino",
           "nomeEn": "Doom Dark Arts",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 1,
           "holo": null
         },
@@ -129,7 +129,7 @@
           "id": "PancakesAlbum.2.5",
           "nome": "Dominância do Destino",
           "nomeEn": "Dominance of Doom",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 1,
           "holo": null
         },
@@ -145,7 +145,7 @@
           "id": "PancakesAlbum.2.7",
           "nome": "Alvo na mira",
           "nomeEn": "Target Locked",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 1,
           "holo": null
         },
@@ -177,7 +177,7 @@
           "id": "PancakesAlbum.3.1",
           "nome": "Dez Anéis",
           "nomeEn": "Ten Rings",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -217,7 +217,7 @@
           "id": "PancakesAlbum.3.6",
           "nome": "Bastões da Yelena",
           "nomeEn": "Yelena's Batons",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 1,
           "holo": null
         },
@@ -233,7 +233,7 @@
           "id": "PancakesAlbum.3.8",
           "nome": "Capacete quântico",
           "nomeEn": "Ant-Man's Helmet",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -257,7 +257,7 @@
           "id": "PancakesAlbum.4.1",
           "nome": "Lagarto",
           "nomeEn": "Lizard",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 1,
           "holo": null
         },
@@ -273,7 +273,7 @@
           "id": "PancakesAlbum.4.3",
           "nome": "Homem-Areia",
           "nomeEn": "Sandman",
-          "tenho": 1,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -345,7 +345,7 @@
           "id": "PancakesAlbum.5.2",
           "nome": "Motocicleta do Steve",
           "nomeEn": "Steve's Motorcycle",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -361,7 +361,7 @@
           "id": "PancakesAlbum.5.4",
           "nome": "Thanos-Cóptero",
           "nomeEn": "Thanos Copter",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -377,7 +377,7 @@
           "id": "PancakesAlbum.5.6",
           "nome": "Fantasticarro",
           "nomeEn": "Fantasticar",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -417,7 +417,7 @@
           "id": "PancakesAlbum.6.1",
           "nome": "Resumo matinal",
           "nomeEn": "Morning Brief",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -425,7 +425,7 @@
           "id": "PancakesAlbum.6.2",
           "nome": "Equipe gastronômica",
           "nomeEn": "Cooking Crew",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -433,7 +433,7 @@
           "id": "PancakesAlbum.6.3",
           "nome": "Amigos do repouso",
           "nomeEn": "Break Buddies",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -441,7 +441,7 @@
           "id": "PancakesAlbum.6.4",
           "nome": "Truque do Gambit",
           "nomeEn": "Gambit's Trick",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -449,7 +449,7 @@
           "id": "PancakesAlbum.6.5",
           "nome": "Caos das cartas",
           "nomeEn": "Card Chaos",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -457,7 +457,7 @@
           "id": "PancakesAlbum.6.6",
           "nome": "Varredura completa",
           "nomeEn": "Clean Sweep",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -481,7 +481,7 @@
           "id": "PancakesAlbum.6.9",
           "nome": "Reparo rápido",
           "nomeEn": "Quick Fix",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         }
@@ -521,7 +521,7 @@
           "id": "PancakesAlbum.7.4",
           "nome": "Lugarnenhum",
           "nomeEn": "Knowhere",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -585,7 +585,7 @@
           "id": "PancakesAlbum.8.2",
           "nome": "Groot",
           "nomeEn": "Groot",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -657,7 +657,7 @@
           "id": "PancakesAlbum.9.1",
           "nome": "Patrulha matinal",
           "nomeEn": "Morning Patrol",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -673,7 +673,7 @@
           "id": "PancakesAlbum.9.3",
           "nome": "Mudança via músculos",
           "nomeEn": "Moving Muscle",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -769,7 +769,7 @@
           "id": "PancakesAlbum.10.5",
           "nome": "Conselho secreto",
           "nomeEn": "Secret Council",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -777,7 +777,7 @@
           "id": "PancakesAlbum.10.6",
           "nome": "Em busca da pipa",
           "nomeEn": "Kite Quest",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -801,7 +801,7 @@
           "id": "PancakesAlbum.10.9",
           "nome": "Naninha das nozes",
           "nomeEn": "Nutty Naptime",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         }
@@ -937,7 +937,7 @@
           "id": "PancakesAlbum.12.6",
           "nome": "Kate Bishop",
           "nomeEn": "Kate Bishop",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -1107,7 +1107,7 @@
           "id": "PancakesAlbum.14.6",
           "nome": "Wolverine",
           "nomeEn": "Wolverine (Super Sticker)",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 4,
           "holo": {
             "tenho": 0,
@@ -1141,7 +1141,7 @@
           "id": "PancakesAlbum.14.9",
           "nome": "Jean Grey",
           "nomeEn": "Jean Grey",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 5,
           "holo": null
         }
@@ -1252,7 +1252,7 @@
           "id": "PancakesAlbum.16.1",
           "nome": "Homem-Formiga",
           "nomeEn": "Ant-Man",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -1260,7 +1260,7 @@
           "id": "PancakesAlbum.16.2",
           "nome": "Falcão",
           "nomeEn": "Falcon",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 4,
           "holo": null
         },
@@ -1381,7 +1381,7 @@
           "id": "PancakesAlbum.17.4",
           "nome": "Demolidor",
           "nomeEn": "Daredevil",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 9,
           "holo": null
         },
