@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-03T19:03:17.208Z",
+  "atualizadoEm": "2026-12-03T19:41:13.557Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -281,7 +281,7 @@
           "id": "PancakesAlbum.4.4",
           "nome": "Otto Octavius",
           "nomeEn": "Otto Octavius",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -297,7 +297,7 @@
           "id": "PancakesAlbum.4.6",
           "nome": "J. Jonah Jameson",
           "nomeEn": "J. Jonah Jameson",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -321,7 +321,7 @@
           "id": "PancakesAlbum.4.9",
           "nome": "Kraven",
           "nomeEn": "Kraven",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         }
@@ -337,7 +337,7 @@
           "id": "PancakesAlbum.5.1",
           "nome": "Aranha-Móvel",
           "nomeEn": "Spider-Mobile",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -497,7 +497,7 @@
           "id": "PancakesAlbum.7.1",
           "nome": "Asgard",
           "nomeEn": "Asgard",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -513,7 +513,7 @@
           "id": "PancakesAlbum.7.3",
           "nome": "K'un-Lun",
           "nomeEn": "K'un-Lun",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -521,7 +521,7 @@
           "id": "PancakesAlbum.7.4",
           "nome": "Lugarnenhum",
           "nomeEn": "Knowhere",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -625,7 +625,7 @@
           "id": "PancakesAlbum.8.7",
           "nome": "Nebula",
           "nomeEn": "Nebula",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -641,7 +641,7 @@
           "id": "PancakesAlbum.8.9",
           "nome": "Kraglin",
           "nomeEn": "Kraglin",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         }
@@ -665,7 +665,7 @@
           "id": "PancakesAlbum.9.2",
           "nome": "Sócios de heroísmo",
           "nomeEn": "Hero Partners",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 2,
           "holo": null
         },
@@ -753,7 +753,7 @@
           "id": "PancakesAlbum.10.3",
           "nome": "Lotação da Esquilo",
           "nomeEn": "Squirrel Shuttle",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -777,7 +777,7 @@
           "id": "PancakesAlbum.10.6",
           "nome": "Em busca da pipa",
           "nomeEn": "Kite Quest",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -849,7 +849,7 @@
           "id": "PancakesAlbum.11.5",
           "nome": "Postura da árvore",
           "nomeEn": "Tree Pose",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -865,7 +865,7 @@
           "id": "PancakesAlbum.11.7",
           "nome": "Revés na rota",
           "nomeEn": "Map Mishap",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
