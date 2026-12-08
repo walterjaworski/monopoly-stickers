@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-07T12:09:25.701Z",
+  "atualizadoEm": "2026-12-08T12:14:19.717Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -97,7 +97,7 @@
           "id": "PancakesAlbum.2.1",
           "nome": "Primeiro feitiço",
           "nomeEn": "First Hex",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -305,7 +305,7 @@
           "id": "PancakesAlbum.4.7",
           "nome": "Mary Jane",
           "nomeEn": "Mary Jane",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -313,7 +313,7 @@
           "id": "PancakesAlbum.4.8",
           "nome": "Electro",
           "nomeEn": "Electro",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -401,7 +401,7 @@
           "id": "PancakesAlbum.5.9",
           "nome": "Carro do Robbie",
           "nomeEn": "Robbie Reye's Car",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         }
@@ -465,7 +465,7 @@
           "id": "PancakesAlbum.6.7",
           "nome": "Travessura laboratorial",
           "nomeEn": "Lab Mischief",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -529,7 +529,7 @@
           "id": "PancakesAlbum.7.5",
           "nome": "Klyntar",
           "nomeEn": "Klyntar",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -617,7 +617,7 @@
           "id": "PancakesAlbum.8.6",
           "nome": "Mantis",
           "nomeEn": "Mantis",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -697,7 +697,7 @@
           "id": "PancakesAlbum.9.6",
           "nome": "Flexão com ostentação",
           "nomeEn": "Big Flex",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -833,7 +833,7 @@
           "id": "PancakesAlbum.11.3",
           "nome": "Navegador",
           "nomeEn": "Navigator",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -913,7 +913,7 @@
           "id": "PancakesAlbum.12.3",
           "nome": "Wiccano",
           "nomeEn": "Wiccan",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
