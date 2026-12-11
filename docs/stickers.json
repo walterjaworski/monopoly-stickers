@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-10T12:12:05.553Z",
+  "atualizadoEm": "2026-12-11T11:38:15.303Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -41,7 +41,7 @@
           "id": "PancakesAlbum.1.4",
           "nome": "Filhote do trovão",
           "nomeEn": "Pup of Thunder",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 1,
           "holo": null
         },
@@ -65,7 +65,7 @@
           "id": "PancakesAlbum.1.7",
           "nome": "Estande enorme",
           "nomeEn": "Big Booth",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 1,
           "holo": null
         },
@@ -113,7 +113,7 @@
           "id": "PancakesAlbum.2.3",
           "nome": "Mãos da devastação",
           "nomeEn": "Hands of Havoc",
-          "tenho": 5,
+          "tenho": 6,
           "raridade": 1,
           "holo": null
         },
@@ -185,7 +185,7 @@
           "id": "PancakesAlbum.3.2",
           "nome": "Mjolnir",
           "nomeEn": "Mjolnir",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -289,7 +289,7 @@
           "id": "PancakesAlbum.4.5",
           "nome": "Spidey",
           "nomeEn": "Spidey",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -313,7 +313,7 @@
           "id": "PancakesAlbum.4.8",
           "nome": "Electro",
           "nomeEn": "Electro",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -321,7 +321,7 @@
           "id": "PancakesAlbum.4.9",
           "nome": "Kraven",
           "nomeEn": "Kraven",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         }
@@ -361,7 +361,7 @@
           "id": "PancakesAlbum.5.4",
           "nome": "Thanos-Cóptero",
           "nomeEn": "Thanos Copter",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -377,7 +377,7 @@
           "id": "PancakesAlbum.5.6",
           "nome": "Fantasticarro",
           "nomeEn": "Fantasticar",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -400,7 +400,7 @@
         {
           "id": "PancakesAlbum.5.9",
           "nome": "Carro do Robbie",
-          "nomeEn": "Robbie Reye's Car",
+          "nomeEn": "Robbie's Ride",
           "tenho": 3,
           "raridade": 2,
           "holo": null
@@ -417,7 +417,7 @@
           "id": "PancakesAlbum.6.1",
           "nome": "Resumo matinal",
           "nomeEn": "Morning Brief",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 2,
           "holo": null
         },
@@ -481,7 +481,7 @@
           "id": "PancakesAlbum.6.9",
           "nome": "Reparo rápido",
           "nomeEn": "Quick Fix",
-          "tenho": 5,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         }
@@ -601,7 +601,7 @@
           "id": "PancakesAlbum.8.4",
           "nome": "Gamora",
           "nomeEn": "Gamora",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 2,
           "holo": null
         },
@@ -721,7 +721,7 @@
           "id": "PancakesAlbum.9.9",
           "nome": "Vigilância no terraço",
           "nomeEn": "Rooftop Watch",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         }
@@ -753,7 +753,7 @@
           "id": "PancakesAlbum.10.3",
           "nome": "Lotação da Esquilo",
           "nomeEn": "Squirrel Shuttle",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         },
@@ -785,7 +785,7 @@
           "id": "PancakesAlbum.10.7",
           "nome": "Visita indesejada",
           "nomeEn": "Unwelcome Guest",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -793,7 +793,7 @@
           "id": "PancakesAlbum.10.8",
           "nome": "Pequeno resgate",
           "nomeEn": "Tiny Rescue",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
