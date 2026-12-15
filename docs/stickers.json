@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-14T11:52:25.331Z",
+  "atualizadoEm": "2026-12-15T11:57:15.348Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -73,7 +73,7 @@
           "id": "PancakesAlbum.1.8",
           "nome": "Supercliente",
           "nomeEn": "Super Shopper",
-          "tenho": 5,
+          "tenho": 6,
           "raridade": 1,
           "holo": null
         },
@@ -145,7 +145,7 @@
           "id": "PancakesAlbum.2.7",
           "nome": "Alvo na mira",
           "nomeEn": "Target Locked",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -217,7 +217,7 @@
           "id": "PancakesAlbum.3.6",
           "nome": "Bastões da Yelena",
           "nomeEn": "Yelena's Batons",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -281,7 +281,7 @@
           "id": "PancakesAlbum.4.4",
           "nome": "Otto Octavius",
           "nomeEn": "Otto Octavius",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 2,
           "holo": null
         },
@@ -353,7 +353,7 @@
           "id": "PancakesAlbum.5.3",
           "nome": "Jato do Pássaro Trovej.",
           "nomeEn": "Thunderbird Jet",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 2,
           "holo": null
         },
@@ -465,7 +465,7 @@
           "id": "PancakesAlbum.6.7",
           "nome": "Travessura laboratorial",
           "nomeEn": "Lab Mischief",
-          "tenho": 6,
+          "tenho": 7,
           "raridade": 2,
           "holo": null
         },
@@ -481,7 +481,7 @@
           "id": "PancakesAlbum.6.9",
           "nome": "Reparo rápido",
           "nomeEn": "Quick Fix",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 2,
           "holo": null
         }
@@ -577,7 +577,7 @@
           "id": "PancakesAlbum.8.1",
           "nome": "Rocket Raccoon",
           "nomeEn": "Rocket Raccoon",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -601,7 +601,7 @@
           "id": "PancakesAlbum.8.4",
           "nome": "Gamora",
           "nomeEn": "Gamora",
-          "tenho": 5,
+          "tenho": 6,
           "raridade": 2,
           "holo": null
         },
@@ -817,7 +817,7 @@
           "id": "PancakesAlbum.11.1",
           "nome": "Malas feitas",
           "nomeEn": "Packed Up",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -833,7 +833,7 @@
           "id": "PancakesAlbum.11.3",
           "nome": "Navegador",
           "nomeEn": "Navigator",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         },
