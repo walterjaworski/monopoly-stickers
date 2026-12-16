@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-15T11:57:15.348Z",
+  "atualizadoEm": "2026-12-16T12:02:09.306Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -153,7 +153,7 @@
           "id": "PancakesAlbum.2.8",
           "nome": "Defesa da posição",
           "nomeEn": "Hold the Line",
-          "tenho": 6,
+          "tenho": 7,
           "raridade": 1,
           "holo": null
         },
@@ -257,7 +257,7 @@
           "id": "PancakesAlbum.4.1",
           "nome": "Lagarto",
           "nomeEn": "Lizard",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -393,7 +393,7 @@
           "id": "PancakesAlbum.5.8",
           "nome": "Bunker móvel",
           "nomeEn": "Mobile Bunker",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -417,7 +417,7 @@
           "id": "PancakesAlbum.6.1",
           "nome": "Resumo matinal",
           "nomeEn": "Morning Brief",
-          "tenho": 6,
+          "tenho": 7,
           "raridade": 2,
           "holo": null
         },
@@ -465,7 +465,7 @@
           "id": "PancakesAlbum.6.7",
           "nome": "Travessura laboratorial",
           "nomeEn": "Lab Mischief",
-          "tenho": 7,
+          "tenho": 8,
           "raridade": 2,
           "holo": null
         },
