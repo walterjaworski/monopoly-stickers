@@ -2,7 +2,7 @@
   "schema": 2,
   "album": "PancakesAlbum",
   "locale": "pt-br",
-  "atualizadoEm": "2026-12-16T12:02:09.306Z",
+  "atualizadoEm": "2026-12-17T12:15:21.179Z",
   "inicio": "2026-11-25T18:00:00Z",
   "fim": "2027-01-27T21:00:00Z",
   "totalStickers": 198,
@@ -49,7 +49,7 @@
           "id": "PancakesAlbum.1.5",
           "nome": "Caça à fantasia",
           "nomeEn": "Costume Hunt",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -65,7 +65,7 @@
           "id": "PancakesAlbum.1.7",
           "nome": "Estande enorme",
           "nomeEn": "Big Booth",
-          "tenho": 4,
+          "tenho": 5,
           "raridade": 1,
           "holo": null
         },
@@ -113,7 +113,7 @@
           "id": "PancakesAlbum.2.3",
           "nome": "Mãos da devastação",
           "nomeEn": "Hands of Havoc",
-          "tenho": 7,
+          "tenho": 8,
           "raridade": 1,
           "holo": null
         },
@@ -145,7 +145,7 @@
           "id": "PancakesAlbum.2.7",
           "nome": "Alvo na mira",
           "nomeEn": "Target Locked",
-          "tenho": 5,
+          "tenho": 6,
           "raridade": 1,
           "holo": null
         },
@@ -193,7 +193,7 @@
           "id": "PancakesAlbum.3.3",
           "nome": "Visor do Ciclope",
           "nomeEn": "Cyclops' Visor",
-          "tenho": 5,
+          "tenho": 6,
           "raridade": 1,
           "holo": null
         },
@@ -201,7 +201,7 @@
           "id": "PancakesAlbum.3.4",
           "nome": "Escudo do Guardião Verm.",
           "nomeEn": "Red Guardian's Shield",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 1,
           "holo": null
         },
@@ -225,7 +225,7 @@
           "id": "PancakesAlbum.3.7",
           "nome": "Knobkerrie do M'Baku",
           "nomeEn": "M'Baku's Knobkerrie",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 2,
           "holo": null
         },
@@ -425,7 +425,7 @@
           "id": "PancakesAlbum.6.2",
           "nome": "Equipe gastronômica",
           "nomeEn": "Cooking Crew",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -633,7 +633,7 @@
           "id": "PancakesAlbum.8.8",
           "nome": "Adam Warlock",
           "nomeEn": "Adam Warlock",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 3,
           "holo": null
         },
@@ -673,7 +673,7 @@
           "id": "PancakesAlbum.9.3",
           "nome": "Mudança via músculos",
           "nomeEn": "Moving Muscle",
-          "tenho": 3,
+          "tenho": 4,
           "raridade": 2,
           "holo": null
         },
@@ -745,7 +745,7 @@
           "id": "PancakesAlbum.10.2",
           "nome": "Roubo do rango",
           "nomeEn": "Snack Snatch",
-          "tenho": 4,
+          "tenho": 6,
           "raridade": 2,
           "holo": null
         },
@@ -825,7 +825,7 @@
           "id": "PancakesAlbum.11.2",
           "nome": "Vou na frente!",
           "nomeEn": "Shotgun!",
-          "tenho": 0,
+          "tenho": 1,
           "raridade": 3,
           "holo": null
         },
@@ -897,7 +897,7 @@
           "id": "PancakesAlbum.12.1",
           "nome": "Hulkling",
           "nomeEn": "Hulkling",
-          "tenho": 2,
+          "tenho": 3,
           "raridade": 3,
           "holo": null
         },
@@ -993,7 +993,7 @@
           "id": "PancakesAlbum.13.3",
           "nome": "Duende Verde",
           "nomeEn": "Green Goblin",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 3,
           "holo": null
         },
@@ -1511,7 +1511,7 @@
           "id": "PancakesAlbum.18.9",
           "nome": "Magneto",
           "nomeEn": "Magneto",
-          "tenho": 1,
+          "tenho": 2,
           "raridade": 11,
           "holo": null
         }
@@ -1617,7 +1617,7 @@
           "id": "PancakesAlbum.20.1",
           "nome": "Hulk",
           "nomeEn": "Hulk (Super Sticker)",
-          "tenho": 2,
+          "tenho": 1,
           "raridade": 4,
           "holo": {
             "tenho": 0,
